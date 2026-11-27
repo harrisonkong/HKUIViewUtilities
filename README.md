@@ -84,7 +84,7 @@ Returns the width if width > height. Otherwise, return the height.
 
 ### public final func shorterEdgeLength() -> CGFloat ###
 
-Returns the height if width <= height. Otherwise, return the width.
+Return the width if width <= height. Otherwise, return the height.
 
 <img src="./docs/cloudline.png" alt="---line---">
 
